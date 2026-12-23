@@ -9,11 +9,39 @@ title: DaVinci Resolve 20
 - Inspector (top right): The control panel showing properties for whatever clip is selected—such as zoom, position, cropping, speed, transitions, and audio volume.
 - VoiceOver (above timeline; top-left)
 
-## ## Actions
+| action                         | keyboard/mouse       |
+| ------------------------------ | -------------------- |
+| Toggle Media Pools & effects   | Top Bar (left side)  |
+| Toggle single/dual viewer mode | Top Bar (right side) |
 
-| action                                 | keyboard/mouse         |
+## Navigation & Track Targeting
+
+| Action                             | Shortcut                 |
+| ---------------------------------- | ------------------------ |
+| Jump to Next / Previous Edit Point | Down Arrow / Up Arrow    |
+| Step Forward / Back 1 Frame        | Right Arrow / Left Arrow |
+| Zoom In / Out on Timeline          | `Cmd + =` / `Cmd + -`    |
+| Fit Entire Timeline to View        | `Shift + Z`              |
+
+## Cutting, Splitting & Deleting
+
+| Action                               | Shortcut               |
+| ------------------------------------ | ---------------------- |
+| Split Clip at Playhead               | `Cmd + B`              |
+| Ripple Delete (deletes & closes gap) | `Shift + Delete`       |
+| Delete Without Closing Gap           | `Delete` (`Backspace`) |
+
+## Selecting & Moving Clips
+
+| Action                               | Shortcut                          |
+| ------------------------------------ | --------------------------------- |
+| Select Clips Forward (Active Track)  | `Y`                               |
+| Select Clips Backward (Active Track) | `Cmd + Y`                         |
+| Select multiple clips                | `Cmd` + Click                     |
+| Move Clip by Exact Frames            | Type + or - + frame count + Enter |
+
+## Speed & Audio Adjustments
+
+| Action                                 | Shortcut               |
 | -------------------------------------- | ---------------------- |
-| Split clip                             | `cmd + B`              |
-| Toggle Media Pools & effects           | Top Bar (left side)    |
-| Toggle single/dual viewer mode         | Top Bar (right side)   |
 | ReTime controls (speed + freeze frame) | Click clip + `cmd + R` |
